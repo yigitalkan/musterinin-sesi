@@ -1,0 +1,7 @@
+Bilge-embedding-1B/
+*.opdownload
+__pycache__/
+*_log.txt
+son_analiz_*
+gercek_yorumlar.csv
+berber*_yorumlar.csv

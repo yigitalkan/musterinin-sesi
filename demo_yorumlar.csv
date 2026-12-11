@@ -1,0 +1,101 @@
+﻿id,tarih,puan,yorum
+1,2026-11-04,5,"Tatlıları taptaze, özellikle tiramisu harika."
+2,2026-09-28,2,"Kahve gelene kadar soğuduk, servis aşırı yavaş."
+3,2026-08-22,4,"Filtre kahvesi çok taze, çekirdekleri kaliteli. Antalya'da denediğim yerler arasında aklımda kaldı."
+4,2026-07-16,5,"Soğuk kahveleri yazın kurtarıcı, cold brew çok başarılı."
+5,2026-06-09,4,"Doğum günümüzde sürpriz pasta getirdiler, çok incelikliydi. Arkadaşlarıma da söyledim."
+6,2026-05-03,5,"Doğum günümüzde sürpriz pasta getirdiler, çok incelikliydi."
+7,2026-11-22,5,"Dekorasyonu çok şık, fotoğraf çekmek için ideal. Hafta sonu gitmiştik."
+8,2026-10-16,5,"Sütlaç tam kıvamında, ev yapımı gibi."
+9,2026-09-09,1,"Personel sayısı yetersiz, herkes koşturuyor ama yetişemiyorlar. Bir daha gelir miyim emin değilim."
+10,2026-08-03,5,"Dekorasyonu çok şık, fotoğraf çekmek için ideal."
+11,2026-06-27,1,Fiyatlar bu porsiyona göre çok yüksek. Hafta sonu gitmiştik.
+12,2026-05-21,5,İşletme sahibi masaya gelip memnuniyetimizi sordu.
+13,2026-12-10,2,Hesabı istemek için bile on beş dakika bekledim.
+14,2026-11-03,5,Deniz manzarası eşliğinde kahve içmek paha biçilemez. Hafta sonu gitmiştik.
+15,2026-09-27,3,"Tuvaletler çok kirliydi, sabun bile yoktu. Genel olarak fena değil."
+16,2026-08-21,2,"Garsonlar ilgisiz, üç kere çağırmak zorunda kaldık. Umarım dikkate alınır."
+17,2026-07-15,4,"Park yeri bulmak imkânsız, yarım saat dolandık. Bir daha gelir miyim emin değilim."
+18,2026-06-08,5,"Filtre kahvesi çok taze, çekirdekleri kaliteli."
+19,2026-05-02,5,"Tatlıları taptaze, özellikle tiramisu harika. Bir daha gelir miyim emin değilim."
+20,2026-11-21,2,"Personel sayısı yetersiz, herkes koşturuyor ama yetişemiyorlar."
+21,2026-10-15,5,"Bahçesi çok huzurlu, ağaçların altında oturmak keyifli."
+22,2026-09-08,1,Her gelişimde zam yapılmış oluyor. Genel olarak fena değil.
+23,2026-08-02,3,"Park yeri bulmak imkânsız, yarım saat dolandık."
+24,2026-06-26,2,"Siparişimiz 40 dakikada geldi, çok bekledik. Genel olarak fena değil."
+25,2026-05-20,5,"Brownie sıcak geldi, yanında dondurma efsane. Bir daha gelir miyim emin değilim."
+26,2026-12-09,5,Deniz manzarası eşliğinde kahve içmek paha biçilemez.
+27,2026-11-02,5,"Brownie sıcak geldi, yanında dondurma efsane."
+28,2026-09-26,1,Lezzet fena değil ama bu fiyatı hak etmiyor. Bir daha gelir miyim emin değilim.
+29,2026-08-20,5,"Cheesecake için özellikle uğruyorum, hiç şaşmıyor."
+30,2026-07-14,2,Çatal bıçak lekeliydi. Arkadaşlarıma da söyledim.
+31,2026-06-07,2,"Müzik çok yüksek, karşımdakini duyamadım. Arkadaşlarıma da söyledim."
+32,2026-05-01,4,"İçerisi sigara kokuyordu, havalandırma yetersiz. Genel olarak fena değil."
+33,2026-11-20,2,Menüdeki fiyatlarla hesaba gelen farklıydı.
+34,2026-10-14,1,"Öğrenci için hiç uygun değil, çok pahalı. Antalya'da denediğim yerler arasında aklımda kaldı."
+35,2026-09-07,3,"Masalar birbirine çok yakın, sohbet etmek zor."
+36,2026-08-01,5,"Barista işini biliyor, kahve önerileri çok iyiydi."
+37,2026-06-25,3,"Yerler yapış yapıştı, temizlik konusunda özensizler. Hafta sonu gitmiştik."
+38,2026-05-19,2,Lezzet fena değil ama bu fiyatı hak etmiyor.
+39,2026-12-08,5,"Priz ve internet var, çalışmak için uygun."
+40,2026-11-01,5,"Barista işini biliyor, kahve önerileri çok iyiydi. Genel olarak fena değil."
+41,2026-09-25,5,"Künefesi çıtır çıtır, peyniri bol. Genel olarak fena değil."
+42,2026-08-19,5,"Koltuklar rahat, saatlerce oturduk. Arkadaşlarıma da söyledim."
+43,2026-07-13,2,"Siparişimiz 40 dakikada geldi, çok bekledik."
+44,2026-06-06,3,"Arabayla gelecekler dikkat etsin, park büyük sorun."
+45,2026-04-30,5,Latte kıvamı ve köpüğü tam olması gerektiği gibi.
+46,2026-11-19,5,"Sakin bir ortam, kitap okumak için sık geliyorum. Hafta sonu gitmiştik."
+47,2026-10-13,5,"Çalışanlar çok güler yüzlü, kendimizi evimizde hissettik."
+48,2026-09-06,3,"Otoparkı yok, sokak arası da hep dolu."
+49,2026-07-31,1,"Kahve gelene kadar soğuduk, servis aşırı yavaş. Bir daha gelir miyim emin değilim."
+50,2026-06-24,2,"Kalabalık saatte gittik, kimse masaya bakmadı. Antalya'da denediğim yerler arasında aklımda kaldı."
+51,2026-05-18,1,"Masamız silinmemişti, önceki müşterinin kırıntıları duruyordu. Antalya'da denediğim yerler arasında aklımda kaldı."
+52,2026-12-07,2,Her gelişimde zam yapılmış oluyor.
+53,2026-10-31,4,Latte kıvamı ve köpüğü tam olması gerektiği gibi. Antalya'da denediğim yerler arasında aklımda kaldı.
+54,2026-09-24,2,"Öğrenci için hiç uygun değil, çok pahalı."
+55,2026-08-18,5,San Sebastian cheesecake hayatımda yediğim en iyisiydi.
+56,2026-07-12,2,Çatal bıçak lekeliydi.
+57,2026-06-05,2,Bir kahve bir tatlıya ödediğim paraya şaşırdım. Bir daha gelir miyim emin değilim.
+58,2026-04-29,5,"Sakin bir ortam, kitap okumak için sık geliyorum."
+59,2026-11-18,2,"Masalar birbirine çok yakın, sohbet etmek zor. Antalya'da denediğim yerler arasında aklımda kaldı."
+60,2026-10-12,3,"Arabayla gelecekler dikkat etsin, park büyük sorun. Arkadaşlarıma da söyledim."
+61,2026-09-05,3,"Müzik çok yüksek, karşımdakini duyamadım."
+62,2026-07-30,4,"Personel menüyü sabırla anlattı, çok kibarlar. Hafta sonu gitmiştik."
+63,2026-06-23,3,Ders çalışmaya geldim ama gürültüden odaklanamadım.
+64,2026-05-17,4,"Tatlı için tekrar gelinir, porsiyon da doyurucu. Bir daha gelir miyim emin değilim."
+65,2026-12-06,5,"Espresso dengeli, ekşi ya da yanık değil. Umarım dikkate alınır."
+66,2026-10-30,5,"Garson çocuğumuzla çok ilgilendi, teşekkür ederiz."
+67,2026-09-23,2,"Bardakta ruj izi vardı, değiştirmelerini istedik. Antalya'da denediğim yerler arasında aklımda kaldı."
+68,2026-08-17,2,"Sipariş karıştı, yanlış ürün geldi ve düzeltmeleri uzun sürdü."
+69,2026-07-11,4,Vale var ama ücretli ve pahalı. Arkadaşlarıma da söyledim.
+70,2026-06-04,5,"Koltuklar rahat, saatlerce oturduk."
+71,2026-04-28,5,"Espresso dengeli, ekşi ya da yanık değil."
+72,2026-11-17,5,"Sütlaç tam kıvamında, ev yapımı gibi. Antalya'da denediğim yerler arasında aklımda kaldı."
+73,2026-10-11,2,Bir kahve bir tatlıya ödediğim paraya şaşırdım.
+74,2026-09-04,5,Her geldiğimde ismimle karşılıyorlar.
+75,2026-07-29,5,San Sebastian cheesecake hayatımda yediğim en iyisiydi. Umarım dikkate alınır.
+76,2026-06-22,5,"Personel menüyü sabırla anlattı, çok kibarlar."
+77,2026-05-16,3,Vale var ama ücretli ve pahalı.
+78,2026-12-05,2,Fiyatlar bu porsiyona göre çok yüksek.
+79,2026-10-29,2,"Bardakta ruj izi vardı, değiştirmelerini istedik."
+80,2026-09-22,3,Menüdeki fiyatlarla hesaba gelen farklıydı. Hafta sonu gitmiştik.
+81,2026-08-16,5,"Türk kahvesi bol köpüklü geldi, yanında lokum ikram ettiler. Antalya'da denediğim yerler arasında aklımda kaldı."
+82,2026-07-10,4,Akşamları aşırı kalabalık ve gürültülü oluyor. Bir daha gelir miyim emin değilim.
+83,2026-06-03,2,"Garsonlar ilgisiz, üç kere çağırmak zorunda kaldık."
+84,2026-04-27,5,"Türk kahvesi bol köpüklü geldi, yanında lokum ikram ettiler."
+85,2026-11-16,4,"Soğuk kahveleri yazın kurtarıcı, cold brew çok başarılı. Antalya'da denediğim yerler arasında aklımda kaldı."
+86,2026-10-10,5,"Künefesi çıtır çıtır, peyniri bol."
+87,2026-09-03,4,Ders çalışmaya geldim ama gürültüden odaklanamadım. Bir daha gelir miyim emin değilim.
+88,2026-07-28,4,"Garson çocuğumuzla çok ilgilendi, teşekkür ederiz. Bir daha gelir miyim emin değilim."
+89,2026-06-21,4,"Priz ve internet var, çalışmak için uygun. Genel olarak fena değil."
+90,2026-05-15,2,"Yerler yapış yapıştı, temizlik konusunda özensizler."
+91,2026-12-04,5,"Cheesecake için özellikle uğruyorum, hiç şaşmıyor. Hafta sonu gitmiştik."
+92,2026-10-28,5,Her geldiğimde ismimle karşılıyorlar. Bir daha gelir miyim emin değilim.
+93,2026-09-21,3,Hesabı istemek için bile on beş dakika bekledim. Bir daha gelir miyim emin değilim.
+94,2026-08-15,4,"Otoparkı yok, sokak arası da hep dolu. Antalya'da denediğim yerler arasında aklımda kaldı."
+95,2026-07-09,5,"Çalışanlar çok güler yüzlü, kendimizi evimizde hissettik. Antalya'da denediğim yerler arasında aklımda kaldı."
+96,2026-06-02,5,İşletme sahibi masaya gelip memnuniyetimizi sordu. Hafta sonu gitmiştik.
+97,2026-04-26,3,"İçerisi sigara kokuyordu, havalandırma yetersiz."
+98,2026-11-15,5,"Tatlı için tekrar gelinir, porsiyon da doyurucu."
+99,2026-10-09,1,"Sipariş karıştı, yanlış ürün geldi ve düzeltmeleri uzun sürdü. Antalya'da denediğim yerler arasında aklımda kaldı."
+100,2026-09-02,2,"Kalabalık saatte gittik, kimse masaya bakmadı."
